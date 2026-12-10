@@ -1,0 +1,4 @@
+htl,series_resistance_ohm_cm2,shunt_resistance_ohm_cm2,saturation_photocurrent_mA_per_cm2,photocurrent_at_mpp_mA_per_cm2,mpp_to_saturation_photocurrent_percent,article_doi,supplementary_table,pdf_page
+Br-PA,0.8,63400.0,28.05,23.9,85.2,10.1016/j.joule.2024.03.009,S13,10
+HPWO,0.96,277000.0,28.08,24.79,88.3,10.1016/j.joule.2024.03.009,S13,10
+Br-PA:HPWO,0.57,1230000.0,28.32,25.43,89.8,10.1016/j.joule.2024.03.009,S13,10

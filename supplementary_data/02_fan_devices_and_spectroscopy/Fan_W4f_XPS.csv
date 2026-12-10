@@ -1,0 +1,7 @@
+film_stack,peak_label_as_reported,binding_energy_eV,area_ratio,fwhm_eV,article_doi,supplementary_table,pdf_page
+ITO/HPWO,W 4f Scan A,36.32,1.0,1.09,10.1016/j.joule.2024.03.009,S3,5
+ITO/HPWO,W 4f Scan B,38.45,0.72,1.03,10.1016/j.joule.2024.03.009,S3,5
+ITO/PM6/HPWO,W 4f Scan A,36.3,1.0,0.96,10.1016/j.joule.2024.03.009,S3,5
+ITO/PM6/HPWO,W 4f Scan B,38.47,0.74,0.98,10.1016/j.joule.2024.03.009,S3,5
+ITO/PM6/HPWO,W 4f Scan C,37.21,0.07,0.5,10.1016/j.joule.2024.03.009,S3,5
+ITO/PM6/HPWO,W 4f Scan D,34.78,0.06,1.1,10.1016/j.joule.2024.03.009,S3,5
