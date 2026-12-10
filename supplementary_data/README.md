@@ -11,4 +11,4 @@ These materials support the discussion in Section 5.1. The file list records the
 
 The five extracts from Fan and He use English column headings and retain the source values and identifiers. Published articles and author datasets carry their respective terms.
 
-The file list marks materials included in the repository and source copies available at their original links. The local collection includes all listed files. The folder’s ignore rules cover the reference copies, the formation-constant source files and the 117.7 MB Zenodo archive. [File availability and source links](sources.csv)
+The repository includes all files in the source list. Git LFS stores the 117.7 MB Zenodo archive. [File checksums and source links](sources.csv)
